@@ -51,6 +51,13 @@ Achieved ~85-90% detection accuracy — a 15-25% improvement over baseline URL-o
 
 > This project requires backend and frontend environments to run locally, along with a Google Safe Browsing API key.
 
+## Datasets
+
+Due to file size constraints, the full e-commerce product reviews dataset (~325MB) is not included in 
+this repository. Data was sourced from publicly available platforms such as Kaggle, GitHub, and other 
+open-source dataset repositories, covering e-commerce product reviews and scam/legitimate website samples 
+used for TF-IDF model training.
+
 ## Screenshots
 
 <img width="1056" height="534" alt="image" src="https://github.com/user-attachments/assets/6ef87399-36f3-4e3b-92cf-89256c892ea8" />
