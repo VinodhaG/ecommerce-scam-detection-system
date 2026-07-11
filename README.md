@@ -60,9 +60,3 @@ Achieved ~85-90% detection accuracy — a 15-25% improvement over baseline URL-o
 <img width="1017" height="598" alt="image" src="https://github.com/user-attachments/assets/f98e0593-a12e-4e04-92d4-7c453395e50d" />
 
 <img width="752" height="641" alt="image" src="https://github.com/user-attachments/assets/4dc5ac58-4cdf-4e5d-827c-399a3c3b719f" />
-
-
-
-
----
-*Final Year Project — Bachelor of Science (Hons) in Computer Science (Cybersecurity), Asia Pacific University*
